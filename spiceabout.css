@@ -1,0 +1,128 @@
+*{
+    background-color: antiquewhite;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:    20px;
+    
+    
+} 
+.nav a:hover{
+    background-color:#7F1D1D;
+    color: white;
+}
+.spice{
+    font-size: 25px;
+    color: #7F1D1D;
+}
+button{
+    transition: 0.2s;
+    border: 10px;
+}
+button:hover{
+    scale: 1.03;
+    border-radius: 10px;
+    background-color: #7F1D1D;
+    color: white;
+}
+.Excellence{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    height: 900px;
+}
+.photo1{
+    margin-left: 25px;
+position: relative;
+transition: 0.3s;
+}
+.photo1:hover{
+scale: 1.1;
+}
+.photo2{
+position: absolute;
+bottom: -20px;
+right: -20px;
+background: pink;padding: 20px;
+border-radius: 15px;
+box-shadow: 0 10px 25px rgba(0,0,0,0,1);
+}
+.content{
+    transition: 0.3s;
+}
+.content:hover{
+    scale: 1.01;
+}
+.main{
+height: 450px;
+background-color: rgb(199, 189, 175);
+padding-top: 80px;
+display: flex;
+gap: 20px;
+
+
+}
+.sub{
+    height: 250px;
+    background-color: white;
+    width: 290px;
+margin-left: 60px; margin-top: 80px;
+border-radius: 30px;
+
+}
+.ing{
+background-color: white;
+margin-left: 100px;
+}
+.sub2{
+    height: 250px;
+    background-color: white;
+    width: 290px;
+margin-left: 60px; margin-top: 80px;
+border-radius: 30px;
+
+}
+.ing2{
+background-color: white;
+margin-left: 100px;
+}
+.sub3{
+    height: 250px;
+    background-color: white;
+    width: 290px;
+margin-left: 60px; margin-top: 80px;
+border-radius: 30px;
+
+}
+.ing3{
+background-color: white;
+margin-left: 100px;
+}
+.sub4{
+    height: 250px;
+    background-color: white;
+    width: 290px;
+margin-left: 60px; margin-top: 80px;
+border-radius: 30px;
+
+}
+.ing4{
+background-color: white;
+margin-left: 100px;
+}
+.last{
+    display: flex;
+    background-color: white;
+padding-left: 80px;
+height: 400px;
+gap: 200px;
+}
+.ex h1{
+    background: transparent;
+    
+text-align: center;
+
+}

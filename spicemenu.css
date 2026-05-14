@@ -1,0 +1,225 @@
+*{
+    background-color: antiquewhite;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:    20px;
+    
+    
+} 
+.nav a:hover{
+    background-color:#7F1D1D;
+    color: white;
+}
+.spice{
+    font-size: 25px;
+    color: #7F1D1D;
+}
+.grid{
+    display: flex;
+    height: 300px;
+    width: 300px;
+    gap: 150px;
+    background-color: white;
+margin-left: 50px; 
+border: 2px solid  white;
+border-radius: 20px ;
+margin-top: 30px;
+}
+.box1{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+   border-radius: 20px;
+   transition:   0.4s ;
+}
+.box1:hover{
+   
+    scale: 1.1;
+}
+button{
+    transition: 0.2s;
+    border: 10px;
+}
+button:hover{
+    scale: 1.03;
+    border-radius: 10px;
+    background-color: #7F1D1D;
+    color: white;
+}
+
+
+
+.box2{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+   border-radius: 20px;
+   transition:   0.4s ;
+}
+.box2:hover{
+   
+    scale: 1.1;
+}
+.imgtuf2{
+margin-left: 0px;
+margin-top: 0px
+}
+.box3{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+   border-radius: 20px;
+   transition:   0.4s ;
+}
+.box3:hover{
+   
+    scale: 1.1;
+}
+.imgtuf3{
+margin-left: 0px;
+margin-top: 0px
+}
+.grid2{
+    display: flex;
+    height: 300px;
+    width: 300px;
+    gap: 150px;
+    background-color: white;
+margin-left: 50px; 
+border: 2px solid  white;
+border-radius: 20px ;
+margin-top: 30px;
+}
+.box4{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+   border-radius: 20px;
+transition:   0.4s ;
+
+}
+.box4:hover{
+   
+    scale: 1.1;
+}
+.bowl1{
+    background-color: white;
+    margin-left: 15px;
+}
+.bowl2{
+    background-color: white;
+    margin-left: 15px;
+}
+.bowl3{
+    background-color: white;
+    margin-left: 15px;
+}
+
+.bowl{
+    background-color: white;
+    margin-left: 15px;
+}
+.bowl5{
+    background-color: white;
+    margin-left: 15px;
+}
+.box5{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+ transition:   0.4s ;
+   border-radius: 20px;
+}
+.box5:hover{
+   
+    scale: 1.1;
+}
+.box6{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+   border-radius: 20px;
+   transition:   0.4s ;
+}
+.box6:hover{
+   
+    scale: 1.1;
+}
+.bowl6{
+    background-color: white;
+    margin-left: 15px;
+}
+.grid3{
+    display: flex;
+    height: 300px;
+    width: 300px;
+    gap: 150px;
+    background-color: white;
+margin-left: 50px; 
+border: 2px solid  white;
+border-radius: 20px ;
+margin-top: 30px;
+}
+.box7{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+   border-radius: 20px;
+   transition:   0.4s ;
+}
+.box7:hover{
+   
+    scale: 1.1;
+}
+.bowl7{
+    background-color: white;
+    margin-left: 15px;
+}.box8{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+   border-radius: 20px;
+   transition:   0.4s ;
+}
+.box8:hover{
+   
+    scale: 1.1;
+}
+.bowl8{
+    background-color: white;
+    margin-left: 15px;
+}.box9{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+   border: 2px solid white;
+   border-radius: 20px;
+   transition:   0.4s ;
+}
+.box9:hover{
+   
+    scale: 1.1;
+}
+.bowl9{
+    background-color: white;
+    margin-left: 15px;
+}
+.add8{
+    transform: 0.4s;
+}
+.add8:hover{
+        
+        background-color: #7F1D1D;
+        
+}

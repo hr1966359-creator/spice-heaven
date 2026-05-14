@@ -1,0 +1,88 @@
+*{
+    background-color: antiquewhite
+}
+.get{
+    margin-top: 200px; margin-left: 50px;
+    
+}
+
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:    20px;
+    
+    
+} 
+.nav a:hover{
+    background-color:#7F1D1D;
+    color: white;
+}
+.spice{
+    font-size: 25px;
+    color: #7F1D1D;
+    margin-left: 20px;
+}
+button{
+    transition: 0.2s;
+    border: 10px;
+}
+button:hover{
+    scale: 1.08;
+    border-radius: 100px;
+    background-color: #7F1D1D;
+    color: white;
+}
+
+
+
+.main1{
+    display: flex;
+    
+}
+.main2{
+    
+    display: flex   ;
+       /* background-color: rgba(132, 121, 107, 0.364); */
+       gap: 300px;
+       height: 600px;
+       border-radius: 0px;
+}
+.card{
+    height: 500px;
+    width: 300px;
+    border-radius: 50px;
+    margin-left: 50px;  
+    
+    background-color: rgba(132, 121, 107, 0.364);
+}   
+.sub{
+     background-color: rgba(132, 121, 107, 0.364);
+     margin-top: 20px;
+display: flex;
+margin-right: 20px;
+
+    }
+.boot{
+    
+width: 600px;
+height: 350px;
+margin-top: 70px;
+border: 1px solid #7F1D1D;
+background-color: white;
+}    
+.our{
+    background-color:rgba(132, 121, 107, 0.364) ;
+    margin-top: 50px    ;
+margin-left: 25px;
+
+
+}
+.last{
+    width: 1000px;
+    padding-left: 100px;
+    padding-right: 100px;
+    background-color: antiquewhite;
+    padding-top: 50PX;
+}
